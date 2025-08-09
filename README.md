@@ -62,6 +62,7 @@ The **Intro to ML** course teaches the fundamental workflow for supervised learn
 
 ---
 
+```markdown
 ## 📂 Repository Structure
 ├── notebooks/
 │   ├── 01_how_models_work.ipynb
@@ -77,6 +78,7 @@ The **Intro to ML** course teaches the fundamental workflow for supervised learn
 │   ├── test.csv
 ├── README.md
 
+```
 ---
 ## 🏆 Key Learnings
 	•	Always validate models on unseen data.
